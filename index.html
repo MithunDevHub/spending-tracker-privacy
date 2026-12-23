@@ -146,6 +146,18 @@
             margin-top: 14px;
         }
 
+        .policy-section ul {
+            margin: 12px 0 0 20px;
+            font-size: 14.5px;
+            line-height: 1.8;
+        }
+
+        .policy-section li + li { margin-top: 6px; }
+
+        .policy-section ul + p { margin-top: 14px; }
+
+        .policy-section a { color: var(--accent); overflow-wrap: anywhere; }
+
         /* ── Contact block ── */
         .contact-card {
             margin-top: 16px;
@@ -230,96 +242,79 @@
                 <span class="app-badge__label">Spending Tracker</span>
             </div>
             <h1>Privacy Policy</h1>
-            <p class="meta">Last updated: September 28, 2026</p>
+            <p class="meta">Effective: 23 December 2026</p>
         </div>
     </header>
 
     <main>
 
-        <p class="intro">
-            Spending Tracker is a personal expense tracking application
-            designed to help users record, organize, and review their financial
-            transactions. This policy explains how the App handles your
-            information.
-        </p>
+        <p class="intro">Applies to the Spending Tracker Android app (com.mios.spending_tracker), version 1.3.0 and later.</p>
 
-        <section class="policy-section">
-            <h2><span class="section-num">01</span> Information We Collect</h2>
-            <p>
-                Spending Tracker does not require users to create an account or provide
-                personal information such as their name, address, or phone number to use
-                the App.
-            </p>
-            <p>
-                Transaction information entered into the App — such as income, expenses,
-                categories, amounts, dates, and related details — is stored locally on
-                your device for the functionality of the App.
-            </p>
+        <section class="policy-section" id="in-short">
+            <h2><span class="section-num">01</span> In short</h2>
+            <ul>
+                <li>Your <strong>personal expenses stay on your phone</strong>. They are never uploaded.</li>
+                <li>Signing in is <strong>optional</strong>. You only need it for <strong>shared groups</strong>.</li>
+                <li>If you use shared groups, the app stores your name and the groups' expenses in Google Firebase. Your email address is used only to identify your account and is never shown to other people.</li>
+                <li>There are no ads, no analytics and no tracking. Nothing is sold.</li>
+            </ul>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">02</span> How Your Information Is Used</h2>
-            <p>
-                Information stored within the App is used to provide features such as
-                transaction tracking, spending summaries, insights, categories,
-                dashboard information, and transaction exports.
-            </p>
+        <section class="policy-section" id="personal-expenses">
+            <h2><span class="section-num">02</span> Personal expenses</h2>
+            <p>Expenses, categories, budgets and settings you record outside a group are stored only on your device. The developer cannot see them. Android may include them in your device backup to your own Google account, if you have backup turned on; that is controlled by Android, not by this app.</p>
+            <p>Uninstalling the app, or "Reset application" in Settings, deletes them.</p>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">03</span> Data Sharing</h2>
-            <p>
-                Spending Tracker does not sell, rent, or share your transaction
-                information with third parties.
-            </p>
-            <p>
-                The App does not transmit your transaction information to a
-                developer-operated server as part of its normal V1 functionality.
-            </p>
+        <section class="policy-section" id="signing-in-and-shared-groups">
+            <h2><span class="section-num">03</span> Signing in and shared groups</h2>
+            <p>Shared groups let several people keep one list of expenses together. To use them you sign in with Google. Sign-in and group data are handled by Google Firebase: Firebase Authentication for sign-in, and Cloud Firestore for groups, whose data is stored in Mumbai, India.</p>
+            <p>When you sign in, Firebase Authentication keeps your Google account's <strong>email address</strong>, name, a link to your profile picture and a user ID, to recognise your account. The app does not show your picture or store it in groups.</p>
+            <p>In groups, the app stores:</p>
+            <ul>
+                <li>your <strong>name</strong> (as it appears on your Google account), shown to the other members;</li>
+                <li>for each group you create or join: the group name, its categories, its members and their roles, and when each person joined;</li>
+                <li>the <strong>expenses added to the group</strong>: amount, currency, category, date, note, and who added or last changed each one;</li>
+                <li><strong>invite codes</strong> created for the group, with their role and expiry.</li>
+            </ul>
+            <p>What other people see:</p>
+            <ul>
+                <li>Members of a group see the group, its members' names, and all of its expenses. Nobody outside a group can read it.</li>
+                <li>Your email address is never shown to other members. If your Google account has no name, you appear as "Member".</li>
+            </ul>
+            <p>This data is used only to run shared groups. It is not used for advertising, not sold and not shared with anyone except Google, which stores it for the app. Data travels encrypted (HTTPS).</p>
+            <p>Google also processes technical data, such as your IP address, to run sign-in and protect against abuse. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">04</span> Exporting Your Data</h2>
-            <p>
-                The App provides an option to export transaction information. When you
-                choose to export your data, the exported file is handled according to
-                the destination and storage options you select on your device.
-            </p>
+        <section class="policy-section" id="exchange-rates">
+            <h2><span class="section-num">04</span> Exchange rates</h2>
+            <p>If you tap "Refresh" under Exchange rates, or add a currency without typing a rate, the app downloads public exchange rates from the currency-api dataset (served by Cloudflare Pages or jsDelivr). No personal or expense data is sent. Like any web server, these services see your device's IP address.</p>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">05</span> Permissions</h2>
-            <p>
-                The App may use device permissions where required by specific
-                functionality. Permissions are requested only when needed by the
-                corresponding feature.
-            </p>
+        <section class="policy-section" id="leaving-a-group-and-deleting-your-account">
+            <h2><span class="section-num">05</span> Leaving a group and deleting your account</h2>
+            <ul>
+                <li><strong>Leave a group:</strong> open the group and tap "Leave group". If you were the last member, the group and its expenses are deleted.</li>
+                <li><strong>Delete a group:</strong> an admin can delete a group with all its expenses and invite codes.</li>
+                <li><strong>Delete your account:</strong> Settings → Account → "Delete account". This removes you from every group, deletes groups where you were the only member, deletes your profile and your sign-in account. Your personal expenses on the phone are not affected.</li>
+            </ul>
+            <p>Expenses you added to a group that still has other members stay in that group, because they belong to the shared list. They keep the name that was shown when you added them.</p>
+            <p>If you can no longer use the app, email the address below and ask for your account to be deleted. Data is deleted within 30 days.</p>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">06</span> Data Security</h2>
-            <p>
-                Since transaction information is stored locally on your device, the
-                security of that information depends on the security of your
-                device, operating system, and device access controls.
-            </p>
+        <section class="policy-section" id="children">
+            <h2><span class="section-num">06</span> Children</h2>
+            <p>The app is not directed at children under 13.</p>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">07</span> Children's Privacy</h2>
-            <p>
-                Spending Tracker is not specifically directed toward children.
-                We do not knowingly collect personal information from children.
-            </p>
+        <section class="policy-section" id="changes">
+            <h2><span class="section-num">07</span> Changes</h2>
+            <p>If this policy changes, the new version will be posted here with a new effective date.</p>
         </section>
 
-        <section class="policy-section">
-            <h2><span class="section-num">08</span> Changes to This Privacy Policy</h2>
-            <p>
-                This Privacy Policy may be updated from time to time to reflect changes
-                to the App or applicable requirements. Any updated version will be
-                published on this page with a revised "Last updated" date.
-            </p>
+        <section class="policy-section" id="contact">
+            <h2><span class="section-num">08</span> Contact</h2>
+            <p>Questions or deletion requests: <a href="mailto:21mithun97@gmail.com">21mithun97@gmail.com</a></p>
         </section>
     </main>
 
