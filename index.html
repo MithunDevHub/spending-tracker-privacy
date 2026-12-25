@@ -242,7 +242,7 @@
                 <span class="app-badge__label">Spending Tracker</span>
             </div>
             <h1>Privacy Policy</h1>
-            <p class="meta">Effective: 23 December 2026</p>
+            <p class="meta">Effective: 25 December 2026</p>
         </div>
     </header>
 
@@ -263,6 +263,7 @@
         <section class="policy-section" id="personal-expenses">
             <h2><span class="section-num">02</span> Personal expenses</h2>
             <p>Expenses, categories, budgets and settings you record outside a group are stored only on your device. The developer cannot see them. Android may include them in your device backup to your own Google account, if you have backup turned on; that is controlled by Android, not by this app.</p>
+            <p>The app also keeps a copy of the expenses you added to shared groups, and of the payments you made or received there to settle up, so that you still have them after leaving a group. It never copies what other members added.</p>
             <p>Uninstalling the app, or "Reset application" in Settings, deletes them.</p>
         </section>
 
@@ -272,14 +273,16 @@
             <p>When you sign in, Firebase Authentication keeps your Google account's <strong>email address</strong>, name, a link to your profile picture and a user ID, to recognise your account. The app does not show your picture or store it in groups.</p>
             <p>In groups, the app stores:</p>
             <ul>
-                <li>your <strong>name</strong> (as it appears on your Google account), shown to the other members;</li>
+                <li>your <strong>name</strong> (as it appears on your Google account, with anything you add to tell you apart from someone with the same name), shown to the other members;</li>
                 <li>for each group you create or join: the group name, its categories, its members and their roles, and when each person joined;</li>
-                <li>the <strong>expenses added to the group</strong>: amount, currency, category, date, note, and who added or last changed each one;</li>
+                <li>the <strong>expenses added to the group</strong>: amount, currency, category, date, note, who added or last changed each one, who paid and who shares it;</li>
+                <li><strong>payments recorded to settle up</strong>: amount, date, who paid whom and who recorded it. The app only keeps track; it never moves money;</li>
                 <li><strong>invite codes</strong> created for the group, with their role and expiry.</li>
             </ul>
             <p>What other people see:</p>
             <ul>
                 <li>Members of a group see the group, its members' names, and all of its expenses. Nobody outside a group can read it.</li>
+                <li>The app shows a settle-up payment only to the payer, the receiver and the person who recorded it. Every member's app can read the group's payments, because it needs them to work out who still owes what.</li>
                 <li>Your email address is never shown to other members. If your Google account has no name, you appear as "Member".</li>
             </ul>
             <p>This data is used only to run shared groups. It is not used for advertising, not sold and not shared with anyone except Google, which stores it for the app. Data travels encrypted (HTTPS).</p>
@@ -288,17 +291,18 @@
 
         <section class="policy-section" id="exchange-rates">
             <h2><span class="section-num">04</span> Exchange rates</h2>
-            <p>If you tap "Refresh" under Exchange rates, or add a currency without typing a rate, the app downloads public exchange rates from the currency-api dataset (served by Cloudflare Pages or jsDelivr). No personal or expense data is sent. Like any web server, these services see your device's IP address.</p>
+            <p>When you open the app or return to it (version 1.3.6 and later), tap "Refresh" under Exchange rates, or add a currency without typing a rate, the app downloads public exchange rates from the currency-api dataset (served by Cloudflare Pages or jsDelivr). No personal or expense data is sent. Like any web server, these services see your device's IP address.</p>
         </section>
 
         <section class="policy-section" id="leaving-a-group-and-deleting-your-account">
             <h2><span class="section-num">05</span> Leaving a group and deleting your account</h2>
             <ul>
-                <li><strong>Leave a group:</strong> open the group and tap "Leave group". If you were the last member, the group and its expenses are deleted.</li>
-                <li><strong>Delete a group:</strong> an admin can delete a group with all its expenses and invite codes.</li>
+                <li><strong>Leave a group:</strong> open the group and tap "Leave group". If you were the last member, the group, its expenses and payments are deleted.</li>
+                <li><strong>Delete a group:</strong> an admin can delete a group with all its expenses, payments and invite codes.</li>
                 <li><strong>Delete your account:</strong> Settings → Account → "Delete account". This removes you from every group, deletes groups where you were the only member, deletes your profile and your sign-in account. Your personal expenses on the phone are not affected.</li>
             </ul>
-            <p>Expenses you added to a group that still has other members stay in that group, because they belong to the shared list. They keep the name that was shown when you added them.</p>
+            <p>In each case a copy of the expenses you added, and of your own settle-up payments, stays on your phone, under "Groups you left". You can remove it there. The copy is not uploaded.</p>
+            <p>Expenses you added to a group that still has other members, and settle-up payments with them, stay in that group, because they belong to the shared list. They keep the name that was shown when they were added.</p>
             <p>If you can no longer use the app, email the address below and ask for your account to be deleted. Data is deleted within 30 days.</p>
         </section>
 
